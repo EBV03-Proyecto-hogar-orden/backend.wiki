@@ -27,18 +27,8 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 
 ## 3. Diagrama de Actividades
 
-### 3.1 Proceso Analizado
-
-El proceso analizado corresponde a la gestión completa de tareas, incluyendo su creación, edición, visualización y eliminación.
-
-Flujo general:
-1. Inicio  
-2. Usuario selecciona acción  
-3. Sistema procesa solicitud  
-4. Se actualiza la información  
-5. Se muestra resultado al usuario  
-
-_(Insertar diagrama de actividades)_
+### HU-12: Actualizar estado de una tarea.
+![Diagrama de actividades](https://drive.google.com/file/d/1262Kk3ZymfFStnmG0yDMuHGutkhdTTwe/view?usp=sharing)
 
 ---
 

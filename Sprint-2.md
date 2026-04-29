@@ -27,8 +27,10 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 
 ## 3. Diagrama de Actividades
 
-### HU-12: Actualizar estado de una tarea.
-![Diagrama de actividades](https://drive.google.com/file/d/1262Kk3ZymfFStnmG0yDMuHGutkhdTTwe/view?usp=sharing)
+### HU-12: Actualizar estado
+<img width="855" height="1012" alt="UML Actividades HU12" src="https://github.com/user-attachments/assets/478e0df9-69c5-4d25-91ca-e939c249d644" />
+ de una tarea.
+
 
 ---
 

@@ -49,8 +49,8 @@ Desarrollar una aplicación web que permita gestionar tareas del hogar de manera
 
 ## 🔗 Enlace al Repositorio
 
-- [Repositorio Backend](https://github.com/usuario/proyecto-backend)
-- [Repositorio Frontend](https://github.com/usuario/proyecto-frontend)
+- [Repositorio Backend](https://github.com/EBV03-Proyecto-hogar-orden/backend)
+- [Repositorio Frontend](https://github.com/EBV03-Proyecto-hogar-orden/frontend)
 
 ---
 

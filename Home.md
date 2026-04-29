@@ -1,16 +1,17 @@
-# 🏠 Documentación del Proyecto
-
----
+# 📘 Documentación del Proyecto
 
 ## 📌 Información Básica
 
-**Nombre del Proyecto:** Sistema de Gestión del Hogar  
-**Equipo:**  
-- Integrante 1 – Backend  
-- Integrante 2 – Frontend  
-- Integrante 3 – QA  
+**Nombre del Proyecto:**  
+Sistema de Gestión del Hogar  
 
-**Docente:** Nombre del docente  
+**Equipo:**  
+- Integrante 1 – Rol  
+- Integrante 2 – Rol  
+- Integrante 3 – Rol  
+
+**Docente:**  
+(Nombre completo del docente)
 
 **Versión actual:**  
 - v0.1 – Sprint 1  
@@ -21,46 +22,50 @@
 
 ## 📖 Descripción General
 
-Este sistema tiene como objetivo facilitar la organización de tareas del hogar mediante una plataforma digital que permite gestionar actividades, responsabilidades y seguimiento de cumplimiento.
+El presente proyecto tiene como propósito desarrollar un sistema que permita la gestión eficiente de tareas del hogar, facilitando la organización, asignación y seguimiento de actividades dentro de un entorno digital. Este sistema busca resolver la falta de organización en actividades domésticas mediante herramientas tecnológicas accesibles y funcionales.
 
 ---
 
 ## 🎯 Objetivo General
 
-Desarrollar una aplicación web que permita gestionar tareas del hogar de forma eficiente, mejorando la organización y productividad de los usuarios.
+Desarrollar una aplicación web que permita gestionar tareas del hogar de manera eficiente, mediante funcionalidades que faciliten la organización, asignación y seguimiento de actividades, garantizando una mejora en la productividad de los usuarios.
 
 ---
 
 ## 📦 Alcance del Proyecto
 
-### ✔ Incluye:
-- Gestión de tareas
+### ✔ Dentro del alcance:
+- Registro y autenticación de usuarios
+- Registro y gestión de tareas
 - Asignación de responsabilidades
-- Seguimiento de progreso
+- Seguimiento del estado de tareas
 
-### ❌ No incluye:
+### ❌ Fuera del alcance:
 - Integración con dispositivos IoT
 - Aplicaciones móviles nativas
+- Sistemas de inteligencia artificial
 
 ---
 
-## 🔗 Enlaces
+## 🔗 Enlace al Repositorio
 
-- [Repositorio Backend](https://github.com/tu-link)
-- [Repositorio Frontend](https://github.com/tu-link)
+- [Repositorio Backend](https://github.com/usuario/proyecto-backend)
+- [Repositorio Frontend](https://github.com/usuario/proyecto-frontend)
 
 ---
 
 ## 📊 Estado del Proyecto
 
 - **Sprint actual:** Sprint 1  
-- **Milestone:** MVP inicial  
-- **Avance:** 30%  
+- **Milestone asociado:** MVP inicial  
+- **Porcentaje de avance:** 0%  
 
 ---
 
-## 📚 Navegación
+## 📚 Navegación de la Wiki
 
 - [Sprint 1](Sprint-1)
 - [Sprint 2](Sprint-2)
 - [Sprint 3](Sprint-3)
+
+---

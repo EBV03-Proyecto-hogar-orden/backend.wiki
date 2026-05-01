@@ -67,15 +67,9 @@ _(Insertar diagrama de contexto)_
 
 ---
 
-### Nivel 2 – Contenedores
+### Nivel 2 – Despliegue
 
-El sistema se divide en:
-
-- **Frontend:** Interfaz de usuario  
-- **Backend:** Lógica de negocio  
-- **Base de Datos:** Almacenamiento de información  
-
-_(Insertar diagrama de contenedores)_
+<img width="617" height="688" alt="image" src="https://github.com/user-attachments/assets/7fb92d03-f420-4941-b807-b0b118d1d920" />
 
 ---
 

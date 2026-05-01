@@ -28,7 +28,8 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 ## 3. Diagrama de Actividades
 
 ### HU-1: Registrar cuenta de usuario.
-<img width="1000" height="2000" alt="image" src="https://github.com/user-attachments/assets/9bbcc361-7f02-481d-93ad-32fc27ec61c9" />
+<img width="1457" height="1705" alt="image" src="https://github.com/user-attachments/assets/a1301ee7-8810-47e5-bce5-a3c5a87d23eb" />
+
 
 ### HU-12: Actualizar estado de una tarea.
 <img width="855" height="1012" alt="UML Actividades HU12" src="https://github.com/user-attachments/assets/478e0df9-69c5-4d25-91ca-e939c249d644" />

@@ -31,7 +31,7 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 <img width="791" height="1591" alt="DiagramasUMLHogarEnOrden-US-01 drawio" src="https://github.com/user-attachments/assets/47641e3c-ea36-4836-80fb-702561a2d681" />
 
 ### HU-02: Inicio de sesión
-<img width="1031" height="991" alt="DiagramasUMLHogarEnOrden-US-02 drawio" src="https://github.com/user-attachments/assets/a0193dde-ba11-4321-aff2-7720174b5fa1" />
+<img width="1031" height="991" alt="DiagramasUMLHogarEnOrden-US-02 drawio (1)" src="https://github.com/user-attachments/assets/05b5b8c6-6964-43e7-8b4f-43cb443e9836" />
 
 ### HU-06: Crear grupo familiar
 <img width="602" height="1041" alt="DiagramasUMLHogarEnOrden-US-06 drawio" src="https://github.com/user-attachments/assets/7753e634-f61a-4ec7-8ba6-a69349d14e1f" />

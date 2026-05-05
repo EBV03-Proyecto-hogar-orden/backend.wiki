@@ -33,7 +33,7 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 ### HU-02: Inicio de sesión
 <img width="1095" height="1066" alt="image" src="https://github.com/user-attachments/assets/e9bed7d4-8c4c-4a59-8d35-61cd73d43d11" />
 
-### HU-03: Crear grupo familiar
+### HU-06: Crear grupo familiar
 <img width="630" height="1311" alt="image" src="https://github.com/user-attachments/assets/02d2dd1f-fc17-44ee-a089-6100c72fbba5" />
 
 ### HU-12: Actualizar estado de una tarea.

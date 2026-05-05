@@ -79,7 +79,7 @@ _(Insertar diagrama de clases actualizado)_
 
 ## 6. Diagrama de despliegue
 
-<img width="2850" height="2850" alt="pLVFSXh74xxp55ty3ZzH0IF-6Digbyi8i4rA0eN5yaLLhcQtTsbxTvhCp18fALVbcdjU8CUSVSjLRv8doUooDh90k7GIAiJkJ7_z3JtJ_VNkIsDHspI9IvPjJD1dZ3Gc286x9xE8cQAKe0Pl948Df62i0rAbald8Qe4E2aeSzhSIm37w7oCjgGfw4ek6_pMeGKtABEAST35BXnt_oMCt-q" src="https://github.com/user-attachments/assets/14ed2105-054a-4e0a-9c33-95cf19c1b579" />
+<img width="6000" height="1400" alt="pLVFSXh74xxp55ty3ZzH0IF-6Digbyi8i4rA0eN5yaLLhcQtTsbxTvhCp18fALVbcdjU8CUSVSjLRv8doUooDh90k7GIAiJkJ7_z3JtJ_VNkIsDHspI9IvPjJD1dZ3Gc286x9xE8cQAKe0Pl948Df62i0rAbald8Qe4E2aeSzhSIm37w7oCjgGfw4ek6_pMeGKtABEAST35BXnt_oMCt-q" src="https://github.com/user-attachments/assets/14ed2105-054a-4e0a-9c33-95cf19c1b579" />
 
 ---
 
@@ -116,27 +116,27 @@ public void crearTarea(String nombre, String descripcion) {
 }
 ```
 
-# Clean Architecture & DDD
+## 10. Clean Architecture & DDD
 
 Este proyecto utiliza una arquitectura basada en capas (Clean Architecture) combinada con conceptos de Diseño Orientado al Dominio (DDD). El objetivo principal es el desacoplamiento de la lógica de negocio de los detalles técnicos (frameworks, bases de datos, interfaces).
 
-## 1. Las Capas de la Arquitectura
+### 10.1. Las Capas de la Arquitectura
 
 El código se organiza en círculos concéntricos donde la dependencia siempre va hacia el interior.
 
-### Capa de Dominio (`src/domain`)
+#### Capa de Dominio (`src/domain`)
 Es el corazón del sistema. Contiene las reglas de negocio que no cambian aunque cambie la tecnología.
 - **Entities:** Modelos de datos puros (clases de Python).
 - **Services:** Lógica de negocio que coordina las entidades.
 - **Schemas / DTOs:** Objetos simples para transferir datos entre capas.
 - **Exceptions:** Errores específicos del negocio (ej. `UserAlreadyExists`).
 
-### Capa de Interfaces (`src/interfaces`)
+#### Capa de Interfaces (`src/interfaces`)
 Es el punto de entrada a la aplicación. Su única misión es recibir peticiones y devolver respuestas.
 - **Serializers (DRF):** Traducen JSON a objetos del sistema y viceversa.
 - **Views:** Controladores que reciben el HTTP Request y llaman a los servicios del dominio.
 
-### Capa de Infraestructura (`src/infraestructure`)
+#### Capa de Infraestructura (`src/infraestructure`)
 Contiene los detalles de implementación y herramientas externas.
 - **Persistence (Models):** Definición de tablas en la base de datos (Django ORM).
 - **Repositories:** Implementaciones concretas para guardar y recuperar datos (ej. `DjangoUserRepository`).
@@ -144,7 +144,7 @@ Contiene los detalles de implementación y herramientas externas.
 
 ---
 
-## 2. Flujo de Datos (Data Flow)
+### 10.2. Flujo de Datos (Data Flow)
 
 Para mantener el orden, los datos siguen este camino estricto:
 
@@ -156,34 +156,34 @@ Para mantener el orden, los datos siguen este camino estricto:
 
 ---
 
-## 3. Principios SOLID Aplicados
+### 10.3. Principios SOLID Aplicados
 
 
-### 1. **S** - Single Responsibility Principle (Responsabilidad Única)
+#### 1. **S** - Single Responsibility Principle (Responsabilidad Única)
 **Concepto:** Una clase o módulo debe tener una única razón para cambiar.
 
 - **Ejemplo en Código:** Modelo `UserSecurity` (`src/infraestructure/persistence/models/user_security.py`).
 - **Aplicación:** Se separó la lógica de seguridad (bloqueos, intentos fallidos) del modelo `User` principal. El modelo `User` gestiona la identidad, mientras que `UserSecurity` gestiona exclusivamente el estado de protección de la cuenta.
 
-### 2. **O** - Open/Closed Principle (Abierto/Cerrado)
+#### 2. **O** - Open/Closed Principle (Abierto/Cerrado)
 **Concepto:** Las entidades de software deben estar abiertas para su extensión, pero cerradas para su modificación.
 
 - **Ejemplo en Código:** Arquitectura de carpetas por `features` en el Frontend.
 - **Aplicación:** La estructura permite añadir nuevos módulos (ej. `profile`, `reports`) simplemente creando nuevas carpetas en `src/features/`. No es necesario modificar el código de autenticación existente para extender la funcionalidad de la aplicación.
 
-### 3. **L** - Liskov Substitution Principle (Sustitución de Liskov)
+#### 3. **L** - Liskov Substitution Principle (Sustitución de Liskov)
 **Concepto:** Los objetos de una subclase deben poder reemplazar a los objetos de la superclase sin alterar la corrección del programa.
 
 - **Ejemplo en Código:** Implementación de Repositorios (ej. `DjangoUserRepository`).
 - **Aplicación:** El sistema está diseñado para interactuar con interfaces de persistencia. Si se creara una implementación para MongoDB que cumpla con el contrato del repositorio, podría sustituir a la de Django sin que los servicios de dominio noten el cambio.
 
-### 4. **I** - Interface Segregation Principle (Segregación de Interfaces)
+#### 4. **I** - Interface Segregation Principle (Segregación de Interfaces)
 **Concepto:** Los clientes no deben estar obligados a depender de interfaces que no utilizan.
 
 - **Ejemplo en Código:** Uso de DTOs como `UserCreateDTO` (`src/domain/users/schemas.py`).
 - **Aplicación:** Los servicios de dominio reciben objetos de datos específicos (DTOs) en lugar de recibir el objeto `Request` de Django o el modelo de base de datos completo. Esto asegura que cada capa solo maneje los datos mínimos necesarios para su función.
 
-### 5. **D** - Dependency Inversion Principle (Inversión de Dependencias)
+#### 5. **D** - Dependency Inversion Principle (Inversión de Dependencias)
 **Concepto:** Las dependencias deben ser sobre abstracciones, no sobre implementaciones concretas.
 
 - **Ejemplo en Código:** Inyección del repositorio en los servicios de dominio (`src/domain/users/services.py`).

@@ -28,16 +28,17 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 ## 3. Diagrama de Actividades
 
 ### HU-1: Registrar cuenta de usuario.
-<img width="1457" height="1705" alt="image" src="https://github.com/user-attachments/assets/a1301ee7-8810-47e5-bce5-a3c5a87d23eb" />
+<img width="791" height="1591" alt="DiagramasUMLHogarEnOrden-US-01 drawio" src="https://github.com/user-attachments/assets/47641e3c-ea36-4836-80fb-702561a2d681" />
 
 ### HU-02: Inicio de sesión
-<img width="1095" height="1066" alt="image" src="https://github.com/user-attachments/assets/e9bed7d4-8c4c-4a59-8d35-61cd73d43d11" />
+<img width="1031" height="991" alt="DiagramasUMLHogarEnOrden-US-02 drawio" src="https://github.com/user-attachments/assets/a0193dde-ba11-4321-aff2-7720174b5fa1" />
 
 ### HU-06: Crear grupo familiar
-<img width="630" height="1311" alt="image" src="https://github.com/user-attachments/assets/02d2dd1f-fc17-44ee-a089-6100c72fbba5" />
+<img width="602" height="1041" alt="DiagramasUMLHogarEnOrden-US-06 drawio" src="https://github.com/user-attachments/assets/7753e634-f61a-4ec7-8ba6-a69349d14e1f" />
 
 ### HU-12: Actualizar estado de una tarea.
-<img width="855" height="1012" alt="UML Actividades HU12" src="https://github.com/user-attachments/assets/478e0df9-69c5-4d25-91ca-e939c249d644" />
+<img width="642" height="1361" alt="DiagramasUMLHogarEnOrden-US-12 drawio" src="https://github.com/user-attachments/assets/199f3e83-dba6-4e4a-87ef-24466cfe318b" />
+
 
 ---
 
@@ -57,13 +58,16 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 
 ### Nivel 1 – Contexto
 
-El sistema interactúa principalmente con:
-- Usuario final
-- Navegador web
+<img width="501" height="361" alt="Diagrama sin título-Contexto drawio" src="https://github.com/user-attachments/assets/6780ac22-dfef-4540-8a03-482754fa5996" />
 
-Describe el sistema como una aplicación web para gestión de tareas del hogar.
+### Nivel 2 - Contenedor
 
-_(Insertar diagrama de contexto)_
+<img width="685" height="861" alt="Diagrama sin título-Contenedor drawio" src="https://github.com/user-attachments/assets/7148a6e7-d2e4-4c7f-8409-9a752a5cef38" />
+
+### Nivel 3 - Componente
+
+<img width="841" height="1281" alt="Diagrama sin título-Componente drawio" src="https://github.com/user-attachments/assets/1e100f6d-a7cd-4c70-8df6-eeed299fc061" />
+
 
 ---
 

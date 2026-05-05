@@ -118,6 +118,9 @@ _(Insertar diagrama de dominio)_
 
 ## 7. Diagrama de Clases (Inicial)
 
+<img width="949" height="1231" alt="image" src="https://github.com/user-attachments/assets/b37cafc2-aff6-40be-a199-d71f0bb3ad69" />
+
+
 ### 7.1 Justificación del Diseño
 
 El diseño inicial se basa en una estructura simple orientada a objetos, donde la clase principal es **Tarea**, encargada de encapsular los atributos y comportamientos relacionados con la gestión de tareas.

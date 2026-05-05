@@ -39,22 +39,9 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 ### HU-12: Actualizar estado de una tarea.
 <img width="642" height="1361" alt="DiagramasUMLHogarEnOrden-US-12 drawio" src="https://github.com/user-attachments/assets/199f3e83-dba6-4e4a-87ef-24466cfe318b" />
 
-
 ---
 
-## 4. Aplicación de Principios SOLID
-
-| Principio | Evidencia en el Código |
-|----------|------------------------|
-| SRP (Single Responsibility Principle) | Cada clase tiene una única responsabilidad, por ejemplo, la clase `TareaService` gestiona únicamente la lógica de tareas |
-| OCP (Open/Closed Principle) | El sistema permite extender funcionalidades sin modificar código existente |
-| LSP (Liskov Substitution Principle) | Las clases derivadas pueden sustituir a sus clases base sin afectar el funcionamiento |
-| ISP (Interface Segregation Principle) | Interfaces específicas para cada funcionalidad |
-| DIP (Dependency Inversion Principle) | Uso de abstracciones en lugar de dependencias concretas |
-
----
-
-## 5. Modelo C4
+## 4. Modelo C4
 
 ### Nivel 1 – Contexto
 
@@ -68,30 +55,9 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 
 <img width="841" height="1281" alt="Diagrama sin título-Componente drawio" src="https://github.com/user-attachments/assets/1e100f6d-a7cd-4c70-8df6-eeed299fc061" />
 
-
 ---
 
-### Nivel 2 – Despliegue
-
-<img width="617" height="688" alt="image" src="https://github.com/user-attachments/assets/7fb92d03-f420-4941-b807-b0b118d1d920" />
-
----
-
-### Nivel 3 – Componentes
-
-Dentro del backend se identifican:
-
-- Controladores  
-- Servicios  
-- Repositorios  
-
-Cada uno con responsabilidades específicas dentro de la arquitectura.
-
-_(Insertar diagrama de componentes)_
-
----
-
-## 6. Diagrama de Clases con Patrón de Diseño
+## 5. Diagrama de Clases con Patrón de Diseño
 
 ### Patrón Aplicado
 
@@ -111,7 +77,7 @@ _(Insertar diagrama de clases actualizado)_
 
 ---
 
-## 7. Aplicación de GRASP
+## 6. Aplicación de GRASP
 
 | Principio | Aplicación en el Proyecto |
 |----------|--------------------------|
@@ -123,7 +89,7 @@ _(Insertar diagrama de clases actualizado)_
 
 ---
 
-## 8. Uso de Código Limpio
+## 7. Uso de Código Limpio
 
 ### Evidencias
 

@@ -79,7 +79,7 @@ _(Insertar diagrama de clases actualizado)_
 
 ## 6. Diagrama de despliegue
 
-<img width="6000" height="1400" alt="pLVFSXh74xxp55ty3ZzH0IF-6Digbyi8i4rA0eN5yaLLhcQtTsbxTvhCp18fALVbcdjU8CUSVSjLRv8doUooDh90k7GIAiJkJ7_z3JtJ_VNkIsDHspI9IvPjJD1dZ3Gc286x9xE8cQAKe0Pl948Df62i0rAbald8Qe4E2aeSzhSIm37w7oCjgGfw4ek6_pMeGKtABEAST35BXnt_oMCt-q" src="https://github.com/user-attachments/assets/14ed2105-054a-4e0a-9c33-95cf19c1b579" />
+<img width="6000" height="1000" alt="pLVFSXh74xxp55ty3ZzH0IF-6Digbyi8i4rA0eN5yaLLhcQtTsbxTvhCp18fALVbcdjU8CUSVSjLRv8doUooDh90k7GIAiJkJ7_z3JtJ_VNkIsDHspI9IvPjJD1dZ3Gc286x9xE8cQAKe0Pl948Df62i0rAbald8Qe4E2aeSzhSIm37w7oCjgGfw4ek6_pMeGKtABEAST35BXnt_oMCt-q" src="https://github.com/user-attachments/assets/14ed2105-054a-4e0a-9c33-95cf19c1b579" />
 
 ---
 

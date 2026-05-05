@@ -49,11 +49,11 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 
 ### Nivel 2 - Contenedor
 
-<img width="685" height="861" alt="Diagrama sin título-Contenedor drawio" src="https://github.com/user-attachments/assets/7148a6e7-d2e4-4c7f-8409-9a752a5cef38" />
+<img width="685" height="862" alt="Diagrama sin título-Contenedor drawio" src="https://github.com/user-attachments/assets/019c3477-73ac-4d6d-814b-efe43ed3a4d9" />
 
 ### Nivel 3 - Componente
 
-<img width="841" height="1281" alt="Diagrama sin título-Componente drawio" src="https://github.com/user-attachments/assets/1e100f6d-a7cd-4c70-8df6-eeed299fc061" />
+<img width="841" height="1281" alt="Diagrama sin título-Componente drawio" src="https://github.com/user-attachments/assets/317763b1-17db-4c03-87a9-614968a4554c" />
 
 ---
 

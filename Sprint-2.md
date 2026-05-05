@@ -28,7 +28,7 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 ## 3. Diagrama de Actividades
 
 ### HU-1: Registrar cuenta de usuario.
-<img width="791" height="1591" alt="DiagramasUMLHogarEnOrden-US-01 drawio" src="https://github.com/user-attachments/assets/47641e3c-ea36-4836-80fb-702561a2d681" />
+<img width="790" height="1591" alt="DiagramasUMLHogarEnOrden-US-01 drawio (1)" src="https://github.com/user-attachments/assets/cccc9ad5-b856-472f-9154-a6a8490bee8b" />
 
 ### HU-02: Inicio de sesión
 <img width="1031" height="991" alt="DiagramasUMLHogarEnOrden-US-02 drawio (2)" src="https://github.com/user-attachments/assets/0f40be58-7cfd-431b-9486-0deef0be9544" />

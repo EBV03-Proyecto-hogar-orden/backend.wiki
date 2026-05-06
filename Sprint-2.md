@@ -28,16 +28,17 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 ## 3. Diagrama de Actividades
 
 ### HU-1: Registrar cuenta de usuario.
-<img width="790" height="1591" alt="DiagramasUMLHogarEnOrden-US-01 drawio" src="https://github.com/user-attachments/assets/1f1ef273-135f-4664-a0fa-0b7e6ce53c16" />
+<img width="790" height="1591" alt="DiagramasUMLHogarEnOrden-US-01 drawio" src="https://github.com/user-attachments/assets/885a7f13-71bf-489f-a333-ce6f05c9735a" />
 
 ### HU-02: Inicio de sesión
-<img width="1031" height="991" alt="DiagramasUMLHogarEnOrden-US-02 drawio" src="https://github.com/user-attachments/assets/a71c5d50-ec06-4419-8bb3-cec12a3817ab" />
+<img width="1032" height="991" alt="DiagramasUMLHogarEnOrden-US-02 drawio" src="https://github.com/user-attachments/assets/f749f158-64ba-4235-b1f5-1e6426e50478" />
 
 ### HU-06: Crear grupo familiar
-<img width="601" height="1041" alt="DiagramasUMLHogarEnOrden-US-06 drawio" src="https://github.com/user-attachments/assets/64138227-b2b9-4521-a02e-8ffe9090c361" />
+<img width="601" height="941" alt="DiagramasUMLHogarEnOrden-US-06 drawio" src="https://github.com/user-attachments/assets/e26e4ecf-3694-4fa2-b28a-d5ffcbd243fa" />
 
 ### HU-12: Actualizar estado de una tarea.
-<img width="642" height="1361" alt="DiagramasUMLHogarEnOrden-US-12 drawio" src="https://github.com/user-attachments/assets/451240a9-16df-473d-90cd-8389fc8622d6" />
+<img width="642" height="1361" alt="DiagramasUMLHogarEnOrden-US-12 drawio" src="https://github.com/user-attachments/assets/415ac127-539c-4f50-80d7-5eec14a77af2" />
+
 ---
 
 ## 4. Modelo C4
@@ -74,7 +75,7 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 <img width="583" height="397" alt="DiagramasUMLHogarEnOrden-BMPN drawio" src="https://github.com/user-attachments/assets/515b7c05-836f-4280-87b1-83bde4c88a2c" />
 
 ---
-##8 8.Diagrama de componentes
+## 8.Diagrama de componentes
 
 
 ---

@@ -6,17 +6,15 @@
 Sistema de Gestión del Hogar  
 
 **Equipo:**  
-- Integrante 1 – Rol  
-- Integrante 2 – Rol  
-- Integrante 3 – Rol  
+- Tomas Parra  – Analisis II  
+- Sebastian Martinez Soto – Analisis II  
 
 **Docente:**  
-(Nombre completo del docente)
+Grissa Maturana
 
 **Versión actual:**  
 - v0.1 – Sprint 1  
 - v0.2 – Sprint 2  
-- v1.0 – Release inicial  
 
 ---
 
@@ -56,9 +54,9 @@ Desarrollar una aplicación web que permita gestionar tareas del hogar de manera
 
 ## 📊 Estado del Proyecto
 
-- **Sprint actual:** Sprint 1  
+- **Sprint actual:** Sprint 2  
 - **Milestone asociado:** MVP inicial  
-- **Porcentaje de avance:** 0%  
+- **Porcentaje de avance:** 45%  
 
 ---
 

@@ -66,7 +66,7 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 
 ## 6. Diagrama de despliegue
 
-<img width="1981" height="1131" alt="DiagramasUMLHogarEnOrden-Despliegue drawio" src="https://github.com/user-attachments/assets/dd3fafe9-e077-4119-bff1-8efe4e4ed481" />
+<img width="1981" height="931" alt="DiagramasUMLHogarEnOrden-Despliegue drawio" src="https://github.com/user-attachments/assets/dd3fafe9-e077-4119-bff1-8efe4e4ed481" />
 
 ---
 

@@ -77,6 +77,7 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 ---
 ## 8.Diagrama de componentes
 
+<img width="1021" height="492" alt="DiagramasUMLHogarEnOrden-Componentes drawio" src="https://github.com/user-attachments/assets/04540cfd-faaf-4a72-820e-cfdfb111f5a1" />
 
 ---
 ## 9. Aplicación de GRASP

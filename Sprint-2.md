@@ -28,65 +28,57 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 ## 3. Diagrama de Actividades
 
 ### HU-1: Registrar cuenta de usuario.
-<img width="790" height="1591" alt="DiagramasUMLHogarEnOrden-US-01 drawio (1)" src="https://github.com/user-attachments/assets/cccc9ad5-b856-472f-9154-a6a8490bee8b" />
+<img width="790" height="1591" alt="DiagramasUMLHogarEnOrden-US-01 drawio" src="https://github.com/user-attachments/assets/1f1ef273-135f-4664-a0fa-0b7e6ce53c16" />
 
 ### HU-02: Inicio de sesión
-<img width="1031" height="991" alt="DiagramasUMLHogarEnOrden-US-02 drawio (2)" src="https://github.com/user-attachments/assets/0f40be58-7cfd-431b-9486-0deef0be9544" />
+<img width="1031" height="991" alt="DiagramasUMLHogarEnOrden-US-02 drawio" src="https://github.com/user-attachments/assets/a71c5d50-ec06-4419-8bb3-cec12a3817ab" />
 
 ### HU-06: Crear grupo familiar
-<img width="602" height="1041" alt="DiagramasUMLHogarEnOrden-US-06 drawio" src="https://github.com/user-attachments/assets/7753e634-f61a-4ec7-8ba6-a69349d14e1f" />
+<img width="601" height="1041" alt="DiagramasUMLHogarEnOrden-US-06 drawio" src="https://github.com/user-attachments/assets/64138227-b2b9-4521-a02e-8ffe9090c361" />
 
 ### HU-12: Actualizar estado de una tarea.
-<img width="642" height="1361" alt="DiagramasUMLHogarEnOrden-US-12 drawio" src="https://github.com/user-attachments/assets/199f3e83-dba6-4e4a-87ef-24466cfe318b" />
-
+<img width="642" height="1361" alt="DiagramasUMLHogarEnOrden-US-12 drawio" src="https://github.com/user-attachments/assets/451240a9-16df-473d-90cd-8389fc8622d6" />
 ---
 
 ## 4. Modelo C4
 
 ### Nivel 1 – Contexto
 
-<img width="501" height="361" alt="Diagrama sin título-Contexto drawio" src="https://github.com/user-attachments/assets/6780ac22-dfef-4540-8a03-482754fa5996" />
+<img width="501" height="362" alt="C4HogarEnOrden-Contexto drawio" src="https://github.com/user-attachments/assets/68c67307-2210-4a65-ba52-740a800f084a" />
 
 ### Nivel 2 - Contenedor
 
-<img width="685" height="862" alt="Diagrama sin título-Contenedor drawio" src="https://github.com/user-attachments/assets/019c3477-73ac-4d6d-814b-efe43ed3a4d9" />
+<img width="685" height="862" alt="C4HogarEnOrden-Contenedor drawio" src="https://github.com/user-attachments/assets/dd18baf6-b3cd-4a97-8342-102d2caa4b17" />
 
 ### Nivel 3 - Componente
 
-<img width="841" height="1281" alt="Diagrama sin título-Componente drawio" src="https://github.com/user-attachments/assets/317763b1-17db-4c03-87a9-614968a4554c" />
+<img width="841" height="1281" alt="C4HogarEnOrden-Componente drawio" src="https://github.com/user-attachments/assets/20c806d7-208e-479c-baeb-878b840d3f69" />
 
 ---
 
-## 5. Diagrama de Clases con Patrón de Diseño
+## 5. Diagrama de Clases
 
-### Patrón Aplicado
+<img width="951" height="1324" alt="DiagramasUMLHogarEnOrden-Clases drawio" src="https://github.com/user-attachments/assets/cb3a45eb-450e-4b72-ae70-b022ec9fb5e5" />
 
-**Patrón MVC (Modelo-Vista-Controlador)**
-
----
-
-### Justificación
-
-El patrón MVC permite separar la lógica de negocio, la interfaz de usuario y el control de flujo, facilitando el mantenimiento, escalabilidad y organización del código.
-
-- Modelo: Representa las entidades (Tarea, Usuario)  
-- Vista: Interfaz de usuario  
-- Controlador: Maneja las solicitudes  
-
-_(Insertar diagrama de clases actualizado)_
 
 ---
 
 ## 6. Diagrama de despliegue
 
-<img width="6000" height="800" alt="pLVFSXh74xxp55ty3ZzH0IF-6Digbyi8i4rA0eN5yaLLhcQtTsbxTvhCp18fALVbcdjU8CUSVSjLRv8doUooDh90k7GIAiJkJ7_z3JtJ_VNkIsDHspI9IvPjJD1dZ3Gc286x9xE8cQAKe0Pl948Df62i0rAbald8Qe4E2aeSzhSIm37w7oCjgGfw4ek6_pMeGKtABEAST35BXnt_oMCt-q" src="https://github.com/user-attachments/assets/14ed2105-054a-4e0a-9c33-95cf19c1b579" />
+<img width="2181" height="1131" alt="DiagramasUMLHogarEnOrden-Despliegue drawio" src="https://github.com/user-attachments/assets/dd3fafe9-e077-4119-bff1-8efe4e4ed481" />
 
 ---
 
-## 7. BPMN
+## 7. Diagrama BPMN
+
+<img width="583" height="397" alt="DiagramasUMLHogarEnOrden-BMPN drawio" src="https://github.com/user-attachments/assets/515b7c05-836f-4280-87b1-83bde4c88a2c" />
 
 ---
-## 8. Aplicación de GRASP
+##8 8.Diagrama de componentes
+
+
+---
+## 9. Aplicación de GRASP
 
 | Principio | Aplicación en el Proyecto |
 |----------|--------------------------|
@@ -98,7 +90,7 @@ _(Insertar diagrama de clases actualizado)_
 
 ---
 
-## 9. Uso de Código Limpio
+## 10. Uso de Código Limpio
 
 ### Evidencias
 
@@ -116,11 +108,11 @@ public void crearTarea(String nombre, String descripcion) {
 }
 ```
 
-## 10. Clean Architecture & DDD
+## 11. Clean Architecture & DDD
 
 Este proyecto utiliza una arquitectura basada en capas (Clean Architecture) combinada con conceptos de Diseño Orientado al Dominio (DDD). El objetivo principal es el desacoplamiento de la lógica de negocio de los detalles técnicos (frameworks, bases de datos, interfaces).
 
-### 10.1. Las Capas de la Arquitectura
+### 11.1. Las Capas de la Arquitectura
 
 El código se organiza en círculos concéntricos donde la dependencia siempre va hacia el interior.
 
@@ -144,7 +136,7 @@ Contiene los detalles de implementación y herramientas externas.
 
 ---
 
-### 10.2. Flujo de Datos (Data Flow)
+### 11.2. Flujo de Datos (Data Flow)
 
 Para mantener el orden, los datos siguen este camino estricto:
 
@@ -156,7 +148,7 @@ Para mantener el orden, los datos siguen este camino estricto:
 
 ---
 
-### 10.3. Principios SOLID Aplicados
+### 10.1. Principios SOLID Aplicados
 
 
 #### 1. **S** - Single Responsibility Principle (Responsabilidad Única)
@@ -191,7 +183,7 @@ Para mantener el orden, los datos siguen este camino estricto:
 
 ---
 
-## 11.🔗 Enlaces Importantes del Proyecto
+## 12.🔗 Enlaces Importantes del Proyecto
 
 Para facilitar la navegación y evaluación de los artefactos del Sprint 2, se presentan los accesos directos a las plataformas de diseño, gestión y documentación:
 

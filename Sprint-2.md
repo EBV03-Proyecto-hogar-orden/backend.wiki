@@ -188,3 +188,19 @@ Para mantener el orden, los datos siguen este camino estricto:
 
 - **Ejemplo en Código:** Inyección del repositorio en los servicios de dominio (`src/domain/users/services.py`).
 - **Aplicación:** La lógica de alto nivel (creación de usuario) no depende directamente de Django ORM. Depende de una abstracción de repositorio que se le pasa como argumento, permitiendo que la lógica de negocio sea independiente de la tecnología de base de datos elegida.
+
+---
+
+## 11.🔗 Enlaces Importantes del Proyecto
+
+Para facilitar la navegación y evaluación de los artefactos del Sprint 2, se presentan los accesos directos a las plataformas de diseño, gestión y documentación:
+
+| Recurso | Descripción | Enlace |
+| :--- | :--- | :--- |
+| 🎨 **Figma** | Prototipo de alta fidelidad y Mockups (UI/UX) | [Acceder a Figma](https://www.figma.com/make/JbmjatinsHCJjIPjuTCD0E/Interfaz-para-Hogar-en-orden?t=RoZNT3MOM04SCFpW-1) |
+| 🚀 **Azure DevOps** | Gestión del Backlog, Sprints y HU priorizadas | [Tablero Azure DevOps](https://dev.azure.com/AyDS2/Hogar%20en%20orden) |
+| 📄 **Documento de Alcance** | Definición detallada | [Ver Documento](https://docs.google.com/document/d/1MXNdpQWBNu3XwhmxinkondD6DMvG6b0GxPYAF7jViuo/edit?usp=sharing) |
+| ✅ **US Completas - Sprint 2** | Detalle de las Historias de Usuario finalizadas en este ciclo | [Ver US Sprint 2](https://drive.google.com/file/d/1CrNAXW2puw-Xi8xWv6d31aexHlCTYcPu/view?usp=sharing) |
+| 🎥 **Video de Sustentación** | Explicación de los avances en el proyecto | [Ver Video](LINK) |
+
+---

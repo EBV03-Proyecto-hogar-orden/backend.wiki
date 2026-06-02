@@ -59,7 +59,7 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 
 ## 5. Diagrama de Clases
 
-<img width="951" height="1324" alt="DiagramasUMLHogarEnOrden-Clases drawio" src="https://github.com/user-attachments/assets/cb3a45eb-450e-4b72-ae70-b022ec9fb5e5" />
+<img width="1493" height="1905" alt="image" src="https://github.com/user-attachments/assets/89371230-a9ce-4ef9-9f04-201d56ec2143" />
 
 
 ---

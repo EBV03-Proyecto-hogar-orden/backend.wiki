@@ -66,21 +66,12 @@ Los ajustes realizados responden a las observaciones recibidas en la retroalimen
 
 ## 5. Casos de Prueba
 
-> Cada Historia de Usuario del Sprint 3 cuenta con mínimo 3 casos de prueba diseñados y ejecutados, con su respectiva evidencia.
-
+> Cada Historia de Usuario del Sprint 3 cuenta con mínimo 3 casos de prueba diseñados y ejecutados, con su respectiva evidencia, las cuales se encuentran disponible y están linkeadas a cada HU que se incluyó dentro del Sprint 3.
+> La evidencia de la ejeución se encuentra dentro de la sección de attachments dentro de cada caso de prueba.
+> Nota Importante ⚠️: Dado que el requerimiento era dejar el diseño de cada caso de prueba en formato Gherkin y Azure DevOps no soporta de manera nativa esta opción, se optó por dejar el detalle de cada caso de prueba dentro de un campo Step, se entiende que no es la manera correcta sin embargo las alternativas que buscamos no cumplian las expectativas de lo que se quería hacer.
 ---
 
 ### HU-XX: [Nombre de la Historia de Usuario]
 
 **Enlace a la HU:** [Ver en Azure DevOps](URL_HU_XX)
 
-#### CP-XX-01: [Nombre del Caso de Prueba]
-
-| Campo | Detalle |
-|-------|---------|
-| **ID** | CP-XX-01 |
-| **Historia de Usuario** | HU-XX |
-| **Descripción** | [Qué se está probando] |
-| **Precondiciones** | [Estado inicial del sistema] |
-| **Pasos** | 1. [Paso 1] <br> 2. [Paso 2] <br> 3. [Paso 3] |
-| **Resultado Esperado*

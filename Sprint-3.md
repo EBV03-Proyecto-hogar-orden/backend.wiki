@@ -129,6 +129,7 @@ Para facilitar la navegación y evaluación de los artefactos del Sprint 2, se p
 | ✅ **US Completas - Sprint 2** | Detalle de las Historias de Usuario finalizadas en este ciclo | [Ver US Sprint 2](https://docs.google.com/document/d/1rw_ZC2UxMuFsMlrA5yxXBRTmtYoiVzCB/edit?usp=drive_link&ouid=108822401860003419396&rtpof=true&sd=true) |
 | 📊 **Diagramas HogarEnOrden S3** | Repositorio central de diagramas | [Ver Diagramas](https://drive.google.com/drive/folders/1BFD6FIa38msPDS03fEVEwLB96nXBgeUR?usp=drive_link) |
 | 🌐 **Aplicación Desplegada** | Acceso directo a la versión operativa del sistema (Demo) | [Ir a la App](https://frontend-mu-beige-27.vercel.app/) |
-| 🎥 **Video de Sustentación** | Explicación de los avances en el proyecto | [Ver Video](https://drive.google.com/file/d/1fTHWXGaUSCsxTWZqdjmVwgexV6rXi7X1/view?usp=drive_link) |
+| 🎥 **Video de Sustentación** | Explicación de los avances en el proyecto | [Ver Video](https://drive.google.com/file/d/1xwSgLLoVdho03lCzrrbzAuK3oav6WTEN/view?usp=sharing) |
+
 
 ---

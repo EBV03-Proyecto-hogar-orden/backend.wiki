@@ -108,13 +108,13 @@ https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/47
 
 ## 5 Evidencia del patron de diseño
 
-Estructura de las carpetas
+### Estructura de las carpetas
 <img width="648" height="265" alt="image" src="https://github.com/user-attachments/assets/63d55902-ca4d-4be3-9a76-1038ef13a9e3" />
 
-Dominio independiente a la tecnologia
+### Dominio independiente a la tecnologia
 <img width="893" height="126" alt="image" src="https://github.com/user-attachments/assets/4e3a5201-a485-4eb8-a8fa-4dc6803c422a" />
 
-Contextos delimitados (Bounded Contexts)
+### Contextos delimitados (Bounded Contexts)
 El proyecto divide el dominio en tres contextos claramente separados, cada uno con su propio repositorio, servicios, esquemas y excepciones:
 
 ### *domain/tasks/ → todo lo relacionado con tareas

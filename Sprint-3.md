@@ -120,3 +120,20 @@ El proyecto divide el dominio en tres contextos claramente separados, cada uno c
 ### *domain/tasks/ → todo lo relacionado con tareas
 ### *domain/home/ → todo lo relacionado con el grupo familiar
 ### *domain/users/ → todo lo relacionado con usuarios y autenticación
+---
+
+## 6.🔗 Enlaces Importantes del Proyecto
+
+Para facilitar la navegación y evaluación de los artefactos del Sprint 2, se presentan los accesos directos a las plataformas de diseño, gestión y documentación:
+
+| Recurso | Descripción | Enlace |
+| :--- | :--- | :--- |
+| 🎨 **Figma** | Prototipo de alta fidelidad y Mockups (UI/UX) | [Acceder a Figma](https://www.figma.com/make/JbmjatinsHCJjIPjuTCD0E/Interfaz-para-Hogar-en-orden?t=5QyTn90LPbIYQ2Yr-1) |
+| 🚀 **Azure DevOps** | Gestión del Backlog, Sprints y HU priorizadas | [Tablero Azure DevOps](https://dev.azure.com/AyDS2/Hogar%20en%20orden) |
+| 📄 **Documento de Alcance** | Definición detallada | [Ver Documento](https://docs.google.com/document/d/16YekdxGGdG3PusCLN2irRjrQCgiRG-2UBMK6z2Bt3tk/edit?usp=sharing) |
+| ✅ **US Completas - Sprint 2** | Detalle de las Historias de Usuario finalizadas en este ciclo | [Ver US Sprint 2](https://docs.google.com/document/d/1rw_ZC2UxMuFsMlrA5yxXBRTmtYoiVzCB/edit?usp=drive_link&ouid=108822401860003419396&rtpof=true&sd=true) |
+| 📊 **Diagramas HogarEnOrden S3** | Repositorio central de diagramas | [Ver Diagramas](https://drive.google.com/drive/folders/1BFD6FIa38msPDS03fEVEwLB96nXBgeUR?usp=drive_link) |
+| 🌐 **Aplicación Desplegada** | Acceso directo a la versión operativa del sistema (Demo) | [Ir a la App](https://frontend-mu-beige-27.vercel.app/) |
+| 🎥 **Video de Sustentación** | Explicación de los avances en el proyecto | [Ver Video](https://drive.google.com/file/d/1fTHWXGaUSCsxTWZqdjmVwgexV6rXi7X1/view?usp=drive_link) |
+
+---

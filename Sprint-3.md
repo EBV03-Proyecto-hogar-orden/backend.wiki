@@ -29,17 +29,24 @@ Los ajustes realizados responden a las observaciones recibidas en la retroalimen
 
 > Un diagrama por cada Historia de Usuario del Sprint 3.
 
-### HU-XX: [Nombre de la Historia de Usuario]
-<!-- Reemplazar con imagen del diagrama -->
-![Diagrama de Secuencia HU-XX](URL_IMAGEN_HU_XX)
+### US-03: Cerrar sesion
+<img width="758" height="1351" alt="SD-US-03" src="https://github.com/user-attachments/assets/405d7aa1-78b0-4150-aa97-c4fa80941024" />
 
-### HU-XX: [Nombre de la Historia de Usuario]
-![Diagrama de Secuencia HU-XX](URL_IMAGEN_HU_XX)
+### US-07: Invitar miembro al hogar
+<img width="2098" height="1397" alt="SD-US-07" src="https://github.com/user-attachments/assets/59ff51d6-c760-4048-a631-9f5ff89cabe9" />
 
-### HU-XX: [Nombre de la Historia de Usuario]
-![Diagrama de Secuencia HU-XX](URL_IMAGEN_HU_XX)
+### US-09: Eliminar miembro del hogar
+<img width="2616" height="1360" alt="SD-US-09" src="https://github.com/user-attachments/assets/f7bd4b4f-f377-4a10-862b-7c62d6478480" />
 
-<!-- Agregar un bloque por cada HU del sprint -->
+### US-17: Editar tarea existente
+<img width="2243" height="1092" alt="SD-US-17" src="https://github.com/user-attachments/assets/3ac13de4-21d5-4a7b-bd66-d1bbaa8b9203" />
+
+### US-18: Eliminar tareas
+<img width="2027" height="1005" alt="SD-US-18" src="https://github.com/user-attachments/assets/2eecd754-c277-41fe-b383-336cbbb8e93d" />
+
+### US-20: Ver historial de tareas completadas
+<img width="1519" height="1244" alt="SD-US-20" src="https://github.com/user-attachments/assets/0bd70657-76c7-42cf-b08b-14ee46da74a6" />
+
 
 ---
 
@@ -47,9 +54,8 @@ Los ajustes realizados responden a las observaciones recibidas en la retroalimen
 
 > Modelado del comportamiento dinámico de al menos un objeto de interés del sistema.
 
-### Objeto: [Nombre del Objeto — ej. Tarea, Grupo Familiar, Notificación]
-
-![Máquina de Estados - Nombre del Objeto](URL_IMAGEN_MAQUINA_ESTADOS)
+### Objeto: Tarea (task)
+<img width="262" height="451" alt="SM-Task" src="https://github.com/user-attachments/assets/b2ceb3fc-e9e9-4ace-8772-132d7fad3881" />
 
 **Descripción de estados y transiciones:**
 
@@ -60,8 +66,6 @@ Los ajustes realizados responden a las observaciones recibidas en la retroalimen
 | `Completada` | La tarea fue finalizada exitosamente | Marcar como completa | — |
 | `Cancelada` | La tarea fue descartada antes de completarse | Cancelación por usuario | — |
 
-<!-- Ajustar estados y transiciones según el objeto elegido -->
-
 ---
 
 ## 5. Casos de Prueba
@@ -71,7 +75,20 @@ Los ajustes realizados responden a las observaciones recibidas en la retroalimen
 > Nota Importante ⚠️: Dado que el requerimiento era dejar el diseño de cada caso de prueba en formato Gherkin y Azure DevOps no soporta de manera nativa esta opción, se optó por dejar el detalle de cada caso de prueba dentro de un campo Step, se entiende que no es la manera correcta sin embargo las alternativas que buscamos no cumplian las expectativas de lo que se quería hacer.
 ---
 
-### HU-XX: [Nombre de la Historia de Usuario]
+### US-03: Cerrar sesion
+https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/30
 
-**Enlace a la HU:** [Ver en Azure DevOps](URL_HU_XX)
+### US-07: Invitar miembro al hogar
+https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/34
 
+### US-09: Eliminar miembro del hogar
+https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/36
+
+### US-17: Editar tarea existente
+https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/44
+
+### US-18: Eliminar tareas
+https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/45
+
+### US-20: Ver historial de tareas completadas
+https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/47

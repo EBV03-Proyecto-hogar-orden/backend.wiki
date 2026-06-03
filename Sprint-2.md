@@ -59,7 +59,7 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 
 ## 5. Diagrama de Clases
 
-<img width="1493" height="1905" alt="image" src="https://github.com/user-attachments/assets/89371230-a9ce-4ef9-9f04-201d56ec2143" />
+<img width="1493" height="1905" alt="image" src="https://github.com/user-attachments/assets/cb92ce81-9f5f-40b3-886d-1aa4e3b4420b" />
 
 
 ---

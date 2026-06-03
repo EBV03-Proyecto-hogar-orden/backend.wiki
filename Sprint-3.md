@@ -36,7 +36,6 @@ Los ajustes realizados responden a las observaciones recibidas en la retroalimen
 ### 2.6 Diagrama BPMN
 <img width="745" height="709" alt="BPMN" src="https://github.com/user-attachments/assets/888e035d-98c6-44a7-91ed-f0d38745e829" />
 
-
 ---
 
 ## 3. Diagramas de Secuencias
@@ -57,9 +56,6 @@ Los ajustes realizados responden a las observaciones recibidas en la retroalimen
 
 ### US-18: Eliminar tareas
 <img width="2027" height="1005" alt="SD-US-18" src="https://github.com/user-attachments/assets/2eecd754-c277-41fe-b383-336cbbb8e93d" />
-
-### US-20: Ver historial de tareas completadas
-<img width="1519" height="1244" alt="SD-US-20" src="https://github.com/user-attachments/assets/0bd70657-76c7-42cf-b08b-14ee46da74a6" />
 
 
 ---
@@ -102,8 +98,6 @@ https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/44
 ### US-18: Eliminar tareas
 https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/45
 
-### US-20: Ver historial de tareas completadas
-https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/47
 ---
 
 ## 5 Evidencia del patron de diseño
@@ -120,6 +114,7 @@ El proyecto divide el dominio en tres contextos claramente separados, cada uno c
 #### • domain/tasks/ → todo lo relacionado con tareas
 #### • domain/home/ → todo lo relacionado con el grupo familiar
 #### • domain/users/ → todo lo relacionado con usuarios y autenticación
+
 ---
 
 ## 6.🔗 Enlaces Importantes del Proyecto

@@ -117,6 +117,6 @@ Dominio independiente a la tecnologia
 Contextos delimitados (Bounded Contexts)
 El proyecto divide el dominio en tres contextos claramente separados, cada uno con su propio repositorio, servicios, esquemas y excepciones:
 
-*domain/tasks/ → todo lo relacionado con tareas
-*domain/home/ → todo lo relacionado con el grupo familiar
-*domain/users/ → todo lo relacionado con usuarios y autenticación
+### *domain/tasks/ → todo lo relacionado con tareas
+### *domain/home/ → todo lo relacionado con el grupo familiar
+### *domain/users/ → todo lo relacionado con usuarios y autenticación

@@ -72,8 +72,7 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 
 ## 7. Diagrama BPMN
 
-<img width="745" height="709" alt="BPMN" src="https://github.com/user-attachments/assets/2eb724f6-30c4-4bef-88f5-d6ea4d0284c4" />
-
+<img width="728" height="697" alt="BPMN" src="https://github.com/user-attachments/assets/bd9cb958-ad7f-46c8-86d1-0cec94d2f152" />
 
 ---
 ## 8.Diagrama de componentes

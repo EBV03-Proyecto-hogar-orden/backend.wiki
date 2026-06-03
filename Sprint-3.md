@@ -117,9 +117,9 @@ https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/47
 ### Contextos delimitados (Bounded Contexts)
 El proyecto divide el dominio en tres contextos claramente separados, cada uno con su propio repositorio, servicios, esquemas y excepciones:
 
-#### *domain/tasks/ → todo lo relacionado con tareas
-#### *domain/home/ → todo lo relacionado con el grupo familiar
-#### *domain/users/ → todo lo relacionado con usuarios y autenticación
+#### • domain/tasks/ → todo lo relacionado con tareas
+#### • domain/home/ → todo lo relacionado con el grupo familiar
+#### • domain/users/ → todo lo relacionado con usuarios y autenticación
 ---
 
 ## 6.🔗 Enlaces Importantes del Proyecto

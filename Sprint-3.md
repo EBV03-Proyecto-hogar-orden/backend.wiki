@@ -34,7 +34,7 @@ Los ajustes realizados responden a las observaciones recibidas en la retroalimen
 
 
 ### 2.6 Diagrama BPMN
-<img width="745" height="709" alt="BPMN" src="https://github.com/user-attachments/assets/888e035d-98c6-44a7-91ed-f0d38745e829" />
+<img width="728" height="697" alt="BPMN" src="https://github.com/user-attachments/assets/e264c0ec-2ea6-47ea-ba42-39d884859cbc" />
 
 ---
 

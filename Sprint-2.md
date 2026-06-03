@@ -72,7 +72,8 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 
 ## 7. Diagrama BPMN
 
-<img width="583" height="397" alt="DiagramasUMLHogarEnOrden-BMPN drawio" src="https://github.com/user-attachments/assets/515b7c05-836f-4280-87b1-83bde4c88a2c" />
+<img width="745" height="709" alt="BPMN" src="https://github.com/user-attachments/assets/2eb724f6-30c4-4bef-88f5-d6ea4d0284c4" />
+
 
 ---
 ## 8.Diagrama de componentes

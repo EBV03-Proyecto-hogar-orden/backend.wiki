@@ -86,7 +86,6 @@ Los ajustes realizados responden a las observaciones recibidas en la retroalimen
 > Cada Historia de Usuario del Sprint 3 cuenta con mínimo 3 casos de prueba diseñados y ejecutados, con su respectiva evidencia, las cuales se encuentran disponible y están linkeadas a cada HU que se incluyó dentro del Sprint 3.
 > La evidencia de la ejeución se encuentra dentro de la sección de attachments dentro de cada caso de prueba.
 > Nota Importante ⚠️: Dado que el requerimiento era dejar el diseño de cada caso de prueba en formato Gherkin y Azure DevOps no soporta de manera nativa esta opción, se optó por dejar el detalle de cada caso de prueba dentro de un campo Step, se entiende que no es la manera correcta sin embargo las alternativas que buscamos no cumplian las expectativas de lo que se quería hacer.
----
 
 ### US-03: Cerrar sesion
 https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/30
@@ -105,3 +104,19 @@ https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/45
 
 ### US-20: Ver historial de tareas completadas
 https://dev.azure.com/AyDS2/Hogar%20en%20orden/_workitems/edit/47
+---
+
+## 5 Evidencia del patron de diseño
+
+Estructura de las carpetas
+<img width="648" height="265" alt="image" src="https://github.com/user-attachments/assets/63d55902-ca4d-4be3-9a76-1038ef13a9e3" />
+
+Dominio independiente a la tecnologia
+<img width="893" height="126" alt="image" src="https://github.com/user-attachments/assets/4e3a5201-a485-4eb8-a8fa-4dc6803c422a" />
+
+Contextos delimitados (Bounded Contexts)
+El proyecto divide el dominio en tres contextos claramente separados, cada uno con su propio repositorio, servicios, esquemas y excepciones:
+
+*domain/tasks/ → todo lo relacionado con tareas
+*domain/home/ → todo lo relacionado con el grupo familiar
+*domain/users/ → todo lo relacionado con usuarios y autenticación

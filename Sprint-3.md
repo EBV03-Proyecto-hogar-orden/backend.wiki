@@ -66,7 +66,7 @@ Los ajustes realizados responden a las observaciones recibidas en la retroalimen
 
 ## 4. Máquina de Estados
 
-> Modelado del comportamiento dinámico de al menos un objeto de interés del sistema.
+> Modelado del comportamiento dinámico de un objeto de interés del sistema.
 
 ### Objeto: Tarea (task)
 <img width="262" height="451" alt="SM-Task" src="https://github.com/user-attachments/assets/b2ceb3fc-e9e9-4ace-8772-132d7fad3881" />

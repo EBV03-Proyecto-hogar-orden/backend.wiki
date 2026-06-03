@@ -59,14 +59,14 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 
 ## 5. Diagrama de Clases
 
-<img width="1493" height="1905" alt="image" src="https://github.com/user-attachments/assets/cb92ce81-9f5f-40b3-886d-1aa4e3b4420b" />
+<img width="1493" height="1905" alt="image" src="https://github.com/user-attachments/assets/b8514086-fdd9-4afc-a965-8b2c5bdbd866" />
 
 
 ---
 
 ## 6. Diagrama de despliegue
 
-<img width="1981" height="500" alt="DiagramasUMLHogarEnOrden-Despliegue drawio" src="https://github.com/user-attachments/assets/dd3fafe9-e077-4119-bff1-8efe4e4ed481" />
+<img width="3694" height="1084" alt="image" src="https://github.com/user-attachments/assets/b7a7ba98-be59-4d94-97e1-1dbff04b089d" />
 
 ---
 
@@ -77,7 +77,7 @@ Los ajustes realizados responden a la necesidad de mejorar la claridad conceptua
 ---
 ## 8.Diagrama de componentes
 
-<img width="1021" height="492" alt="DiagramasUMLHogarEnOrden-Componentes drawio" src="https://github.com/user-attachments/assets/04540cfd-faaf-4a72-820e-cfdfb111f5a1" />
+<img width="1645" height="1707" alt="image" src="https://github.com/user-attachments/assets/2bb10fc2-87d2-48ca-b8b1-b97e2a352c72" />
 
 ---
 ## 9. Aplicación de GRASP

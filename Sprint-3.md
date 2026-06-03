@@ -23,6 +23,20 @@ Consolidar la funcionalidad del sistema mediante la implementación de nuevas hi
 
 Los ajustes realizados responden a las observaciones recibidas en la retroalimentación del Sprint 2. Se corrigieron inconsistencias en los modelos de diseño y se mejoró la coherencia entre los diagramas y la implementación real del sistema, logrando una mayor alineación con los principios de Clean Architecture y DDD.
 
+### 2.3 Diagrama de despliegue
+<img width="3694" height="1084" alt="image" src="https://github.com/user-attachments/assets/b2563bee-cd32-445b-ab51-fc4b24f75a43" />
+
+### 2.4 Diagrama de componentes
+<img width="1645" height="1707" alt="image" src="https://github.com/user-attachments/assets/a63cc285-9816-4372-993b-437a7fd5d41f" />
+
+### 2.5 Diagrama de clases
+<img width="1493" height="1905" alt="image" src="https://github.com/user-attachments/assets/6a34144c-b29d-4be9-8d19-edcdc7f8a8ba" />
+
+
+### 2.6 Diagrama BPMN
+<img width="745" height="709" alt="BPMN" src="https://github.com/user-attachments/assets/888e035d-98c6-44a7-91ed-f0d38745e829" />
+
+
 ---
 
 ## 3. Diagramas de Secuencias
@@ -64,7 +78,6 @@ Los ajustes realizados responden a las observaciones recibidas en la retroalimen
 | `Pendiente` | La tarea ha sido creada pero no iniciada | Creación de tarea | Asignación / Inicio |
 | `En Progreso` | La tarea está siendo ejecutada | Inicio por usuario | Completar / Cancelar |
 | `Completada` | La tarea fue finalizada exitosamente | Marcar como completa | — |
-| `Cancelada` | La tarea fue descartada antes de completarse | Cancelación por usuario | — |
 
 ---
 
